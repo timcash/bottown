@@ -87,7 +87,7 @@ The AI plays until you take control. Move either stick or use WASD to jump in. A
 | Version | What changed |
 | --- | --- |
 | [v0.28.1](https://github.com/timcash/bottown/releases/tag/v0.28.1) | Corrects a pilot issue in v0.28.0 that prevented artillery from sidestepping guard fire while aiming at a turret. Includes the updated Mac and Linux audio. [Watch the trailer](https://github.com/timcash/bottown/releases/download/v0.28.1/BOT-TOWN.mp4) |
-| [v0.28.0](https://github.com/timcash/bottown/releases/tag/v0.28.0) | Weapons react to heat, charge and movement on Mac and Linux. Artillery pilots sidestep guard fire at defended crossings. [Watch the trailer](https://github.com/timcash/bottown/releases/download/v0.28.0/BOT-TOWN.mp4) |
+| [v0.28.0](https://github.com/timcash/bottown/releases/tag/v0.28.0) | Weapons react to heat, charge and movement on Mac and Linux. The artillery sidestep was inactive in this build and is fixed in v0.28.1. [Watch the trailer](https://github.com/timcash/bottown/releases/download/v0.28.0/BOT-TOWN.mp4) |
 | [v0.27.0](https://github.com/timcash/bottown/releases/tag/v0.27.0) | Bosses, tracked minibosses and plasma tanks can shoot through the buildings you use for cover. |
 | [v0.26.1](https://github.com/timcash/bottown/releases/tag/v0.26.1) | Your weapon survives death, travel and relaunches. Defeat a cave miniboss and walk over its drop to swap weapons. |
 | [v0.26.0](https://github.com/timcash/bottown/releases/tag/v0.26.0) | Tougher turrets defend fortified crossings. Clear the defenders and nearby miniboss before pushing north. |
