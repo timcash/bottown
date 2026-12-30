@@ -75,7 +75,7 @@ The AI plays until you take control. Move either stick or use WASD to jump in. A
 
 ### December 29 · Earth campaign preview
 
-[Try it on the web](https://timcash.github.io/). The latest downloadable version is still **v0.27.0**.
+[Try it on the web](https://timcash.github.io/). See the download history below for current builds.
 
 - Follow the descent from the globe through a 128 km terrain survey to a 396 m mission map. Occupied ground is red, water is blue and trees are green.
 - Fight across nine Earth regions, from the Mississippi Delta to the Kenya Rift. Real elevation profiles shape the terrain. Bases, crossings and combat routes are fictional.
@@ -86,6 +86,7 @@ The AI plays until you take control. Move either stick or use WASD to jump in. A
 
 | Version | What changed |
 | --- | --- |
+| [v0.28.0](https://github.com/timcash/bottown/releases/tag/v0.28.0) | Weapons react to heat, charge and movement on Mac and Linux. Artillery pilots sidestep guard fire at defended crossings. [Watch the trailer](https://github.com/timcash/bottown/releases/download/v0.28.0/BOT-TOWN.mp4) |
 | [v0.27.0](https://github.com/timcash/bottown/releases/tag/v0.27.0) | Bosses, tracked minibosses and plasma tanks can shoot through the buildings you use for cover. |
 | [v0.26.1](https://github.com/timcash/bottown/releases/tag/v0.26.1) | Your weapon survives death, travel and relaunches. Defeat a cave miniboss and walk over its drop to swap weapons. |
 | [v0.26.0](https://github.com/timcash/bottown/releases/tag/v0.26.0) | Tougher turrets defend fortified crossings. Clear the defenders and nearby miniboss before pushing north. |
